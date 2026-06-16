@@ -1,0 +1,139 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.todo-containeter{
+    width: 600px;
+    margin: 30px auto 0;
+    background-color: #dfdcdc;
+
+}
+.todo-containeter .add-task{
+    padding: 15px ;
+    background-color:rgb(255, 170, 186) ;
+    position: relative;
+}
+.todo-containeter .add-task input{
+    display: inline-block;
+    padding: 10px 15px ;
+    border : none;
+    background-color: rgba(255, 255,  255, 0.3);
+    width: calc(100% - 15px);
+    color : black;
+    font-size: 20px;
+
+}
+.todo-containeter .add-task input:focus{
+    outline: none;
+}
+.todo-containeter .add-task .plus {
+    position: absolute;
+    height: 43px;
+    width: 43px;
+    background-color: #fff;
+    right:12px;
+    border-radius:50%;
+    line-height: 40px;
+    -webkit-border-radius:50%;
+    -moz-border-radius:50%;
+    -ms-border-radius:50%;
+    -o-border-radius:50%;
+    text-align: center;
+    color:rgb(255, 170, 186);
+    cursor: pointer;
+    font-size: 35px ;
+    transition: transform 0.3s  ;
+    -webkit-transition: transform 0.3s  ;
+    -moz-transition: transform 0.3s  ;
+    -ms-transition: transform 0.3s  ;
+    -o-transition: transform 0.3s  ;
+}
+.todo-containeter .add-task .plus:hover {
+    transform:rotate(90deg) ;
+    -webkit-transform:rotate(90deg) ;
+    -moz-transform:rotate(90deg) ;
+    -ms-transform:rotate(90deg) ;
+    -o-transform:rotate(90deg) ;
+}
+.todo-containeter .tasks-content {
+    padding: 15px ;
+}
+.todo-containeter .tasks-content .no-tasks-message{
+
+    color:#777;
+    font-size: 15px;
+
+}
+.todo-containeter .tasks-content > span{
+    display: block;
+    background-color: #fff;
+    padding: 10px;
+}
+.todo-containeter .tasks-content > span:not(:last-child){
+    margin-bottom: 10px;
+}
+.todo-containeter .tasks-content .task-box .delete{
+    float: right ;
+    background-color: #e91e63;
+    padding: 4px 10px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -o-border-radius: 4px;
+}
+/* .todo-containeter .tasks-content .task-box.finished {
+    text-decoration: line-through;
+  
+} */
+
+.todo-containeter .tasks-content .task-box.finished {
+    text-decoration: line-through;
+}
+
+
+
+.task-stats{
+    overflow: hidden;
+    margin: 10px auto;
+    width: 600px;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.task-stats .tasks-count{
+    width:50%;
+    float: left;
+    padding: 10px;
+
+
+}
+.task-stats .tasks-completed{
+    width:50%;
+    float: right;
+    text-align: right;
+    padding: 10px;
+}
+
+.task-stats .tasks-count span,
+.task-stats .tasks-completed span{
+    color: #fff;
+    padding: 1px 5px;
+    font-size: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.task-stats .tasks-count span{
+    background-color: #e91e63;
+}
+.task-stats .tasks-completed span{
+    background-color: #03A9F4;
+}
+
+
